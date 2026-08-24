@@ -14,6 +14,22 @@ The demo product is **Poutine League** — an internal, gamified experience for 
 
 These three documents are human-owned; see [`AGENTS.md`](AGENTS.md#foundational-documents) for how agents should treat them.
 
+## Presentation companion
+
+The [companion deck](https://github.com/rpothin/presentations-backstage/tree/main/completed/ai-native-power-platform-ide) uses this repository as a retained, exploratory journey across one Power Platform solution. It is not a transcript of one magic prompt or a claim of fully autonomous delivery; it is evidence of what an AI-assisted developer loop can produce when the surrounding harness, execution surfaces, and human gates are explicit.
+
+The central message is: **the interface is moving; responsibility is not.** Skills and plugins guide and route work to existing MCP, SDK, CLI, connector, API, and service surfaces. People still own architecture, security, review, release, and operational accountability.
+
+### Walkthrough path
+
+| Step | Repository evidence |
+|---|---|
+| **Data model** | [`solutions/poutineleaguecore/`](solutions/poutineleaguecore/) contains the Dataverse tables, relationships, seed data, and solution artifacts. |
+| **Application** | [`code-apps/employee-app/`](code-apps/employee-app/) contains the React/Vite/TypeScript Power Apps code app for submission, discovery, and leaderboard experiences. |
+| **Automation** | The solution contains the supporting Power Automate cloud flows for submission review and nightly leaderboard updates. |
+| **Agentic layer** | [`agents/fun-facts/`](agents/fun-facts/) contains the Copilot Studio source for the specialized Fun Facts backend agent. |
+| **Reliability by default** | [`AGENTS.md`](AGENTS.md), [`PRODUCT.md`](PRODUCT.md), [`ARCHITECTURE.md`](ARCHITECTURE.md), [`code-apps/DESIGN.md`](code-apps/DESIGN.md), and the repository gates provide the harness and evidence trail around the work. |
+
 ## Implementation snapshot
 
 The first end-to-end slice of Poutine League is taking shape across the Power Platform:
@@ -44,6 +60,18 @@ The first end-to-end slice of Poutine League is taking shape across the Power Pl
 
 > [!NOTE]
 > These screenshots capture the current Dev-environment implementation and sample data. The product UI, agent behavior, and automation details will continue to evolve during the demo build.
+
+### Operating loop
+
+The artifacts are produced through a repeatable loop rather than a single prompt:
+
+1. **Inspect** live state, source, metadata, and dependencies.
+2. **Plan** the smallest coherent change with dependencies visible.
+3. **Act** through the execution surface appropriate to the task.
+4. **Verify** live state and repository evidence independently.
+5. **Gate and commit**, then inspect again because live state remains the source of truth.
+
+The current demo focuses on this development loop. Deterministic CI/CD promotion and AI-powered operations remain future reliability work, not claims of production readiness.
 
 ## Session framing
 
