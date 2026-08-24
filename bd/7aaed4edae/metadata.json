@@ -1,0 +1,30 @@
+{
+  "cli_version": "0.9.0",
+  "checkpoint_id": "bd7aaed4edae",
+  "strategy": "manual-commit",
+  "branch": "rpothin-document-implementation-visuals",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "README.md",
+    "docs/images/dataverse-poutine-league-schema.png",
+    "docs/images/fun-facts-agent.png",
+    "docs/images/nightly-leaderboard-flow.png",
+    "docs/images/poutine-league-employee-app.png"
+  ],
+  "sessions": [
+    {
+      "metadata": "/bd/7aaed4edae/0/metadata.json",
+      "transcript": "/bd/7aaed4edae/0/full.jsonl",
+      "compact_transcript": "/bd/7aaed4edae/0/transcript.jsonl",
+      "content_hash": "/bd/7aaed4edae/0/content_hash.txt",
+      "prompt": "/bd/7aaed4edae/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 0,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 0,
+    "output_tokens": 4590,
+    "api_call_count": 8
+  }
+}

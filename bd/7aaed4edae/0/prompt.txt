@@ -1,0 +1,46 @@
+<copilot_tauri_workspace>
+project_session_id: f0d03fdf-379f-40ed-89a1-5fd3b5c17f18
+project_id: 4b56dfe6-0f9b-4ba2-95bc-531b6720d604
+project_name: mcdm26-ai-native-powerplatform-dev
+project_github_repo: rpothin/mcdm26-ai-native-powerplatform-dev
+project_default_branch: main
+workspace_type: worktree
+workspace_name: New session
+workspace_branch: rpothin-automatic-umbrella
+workspace_path: C:\Users\rapha\.copilot\copilot-worktrees\mcdm26-ai-native-powerplatform-dev\rpothin-automatic-umbrella
+repo_root: C:\Users\rapha\.copilot\copilot-worktrees\mcdm26-ai-native-powerplatform-dev\rpothin-automatic-umbrella
+default_branch: main
+base_branch: main
+original_generated_branch: rpothin-automatic-umbrella
+current_branch: rpothin-automatic-umbrella
+</copilot_tauri_workspace>
+
+<copilot_working_context>
+container_kind: repository
+current_working_directory: C:\Users\rapha\.copilot\copilot-worktrees\mcdm26-ai-native-powerplatform-dev\rpothin-automatic-umbrella
+current_working_directory_is_git_repo: true
+checkout_strategy: worktree
+member_repositories:
+- repo_name: mcdm26-ai-native-powerplatform-dev
+  repo_full_name: rpothin/mcdm26-ai-native-powerplatform-dev
+  main_checkout_path: C:\Users\rapha\.copilot\repos\mcdm26-ai-native-powerplatform-dev
+  main_checkout_branch: main
+  current_checkout_kind: worktree
+  current_checkout_path: C:\Users\rapha\.copilot\copilot-worktrees\mcdm26-ai-native-powerplatform-dev\rpothin-automatic-umbrella
+  current_checkout_branch: rpothin-automatic-umbrella
+</copilot_working_context>
+
+<copilot_artifacts>
+artifacts_dir: C:\Users\rapha\.copilot\session-state\799fbe8c-2765-4d2f-afa2-c35ecd62438a\files
+Write scratch artifacts (plans, task lists, notes) in this folder instead of the repo.
+</copilot_artifacts>
+
+<branch_rename_request>
+Before creating or editing any files, call the rename_branch tool with a kebab-case version of the session name you chose.
+</branch_rename_request>
+
+Can you please by any chance add the attached visual result of our implementation work to the main README with eventually some notes?
+
+<system_notification>
+Reminder: This session currently has an auto-generated or placeholder name. Before replying to the user, call the `rename_session` tool to give it a short, descriptive title based on the user's intent.
+</system_notification>
