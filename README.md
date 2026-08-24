@@ -14,6 +14,37 @@ The demo product is **Poutine League** — an internal, gamified experience for 
 
 These three documents are human-owned; see [`AGENTS.md`](AGENTS.md#foundational-documents) for how agents should treat them.
 
+## Implementation snapshot
+
+The first end-to-end slice of Poutine League is taking shape across the Power Platform:
+
+<p align="center">
+  <img src="docs/images/dataverse-poutine-league-schema.png" width="800" alt="Dataverse tables and relationships for Poutine League">
+</p>
+
+**Dataverse foundation.** The schema includes the core Poutine League tables, relationships, and seeded Montreal restaurant data.
+
+<p align="center">
+  <img src="docs/images/poutine-league-employee-app.png" width="800" alt="Poutine League employee app browse screen">
+</p>
+
+**Employee experience.** The code app provides a browse view with search, tag filters, restaurant and price details, ratings, reviews, and try counts.
+
+<p align="center">
+  <img src="docs/images/nightly-leaderboard-flow.png" width="800" alt="Successful Power Automate nightly leaderboard snapshot run">
+</p>
+
+**Deterministic backend processing.** A nightly Power Automate flow aggregates leaderboard categories, replaces the previous snapshot entries, and writes the new results to Dataverse.
+
+<p align="center">
+  <img src="docs/images/fun-facts-agent.png" width="800" alt="Fun Facts Copilot Studio agent configuration">
+</p>
+
+**Agentic experiences.** The Fun Facts Copilot Studio agent is configured as a narrow, read-only backend agent with structured request/response handling, reusable skills, Dataverse access, and constrained web enrichment.
+
+> [!NOTE]
+> These screenshots capture the current Dev-environment implementation and sample data. The product UI, agent behavior, and automation details will continue to evolve during the demo build.
+
 ## Session framing
 
 Most attendees already know the traditional Power Platform maker experience in the browser. This repo supports a session that explores:
